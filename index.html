@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>초간단 챗봇 UI</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, 'Noto Sans KR', sans-serif;
+      background: #f6f7fb;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 { margin-bottom: 16px; }
+    #chat {
+      height: 60vh;
+      border: 1px solid #ddd;
+      background: #fff;
+      border-radius: 8px;
+      padding: 12px;
+      overflow-y: auto;
+    }
+    .msg {
+      margin: 8px 0;
+      padding: 8px 12px;
+      border-radius: 8px;
+      max-width: 70%;
+    }
+    .user {
+      background: #e0e7ff;
+      margin-left: auto;
+    }
+    .bot {
+      background: #f1f5f9;
+      margin-right: auto;
+    }
+    #row {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    #input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    #send {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      background: #3867ff;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>초간단 챗봇 UI (디자인만)</h1>
+  <div id="chat">
+    <div class="msg user">안녕하세요!</div>
+    <div class="msg bot">반갑습니다 😃</div>
+  </div>
+  <div id="row">
+    <input id="input" type="text" placeholder="메시지를 입력하세요" />
+    <button id="send">전송</button>
+  </div>
+</body>
+</html>
